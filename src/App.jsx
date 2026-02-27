@@ -9,6 +9,7 @@ import Leaderboard from "./pages/Leaderboard";
 import MyCourse from "./pages/MyCourse";
 import Assignment from "./pages/Assignment";
 import Attendance from "./pages/Attendance";
+import AITutor from "./components/AITutor";
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
             <Route path="/mycourse" element={<MyCourse />} />
             <Route path="/assignment" element={<Assignment />} />
             <Route path="/attendance" element={<Attendance />} />
+            <Route path="/aitutor" element={<AITutor />} />
           </Routes>
         </div>
       </div>
