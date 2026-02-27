@@ -1,22 +1,35 @@
 import React from "react";
+import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
+import Dashboard from "./pages/Dashboard";
+import Activity from "./pages/Activity";
+import Settings from "./pages/Settings";
+import Leaderboard from "./pages/Leaderboard";
+import MyCourse from "./pages/MyCourse";
+import Assignment from "./pages/Assignment";
+import Attendance from "./pages/Attendance";
 
 function App() {
   return (
-    <div>
-      {/* Navbar */}
-      <Navbar />
-
-      {/* Sidebar */}
-      <Sidebar />
-
-      {/* Main Content */}
-      <div className="ml-64 pt-20 px-6">
-        <h1 className="text-3xl font-bold">Welcome to Smart Classroom Hub</h1>
-        <p className="mt-4 text-slate-700">Here you can see your dashboard and activities.</p>
+    <Router>
+      <div>
+        <Navbar />
+        <Sidebar />
+        <div className="ml-64 pt-20 px-6">
+          <Routes>
+            <Route path="/" element={<Navigate to="/dashboard" />} />
+            <Route path="/activity" element={<Activity />} />
+            <Route path="/dashboard" element={<Dashboard />} />
+            <Route path="/settings" element={<Settings />} />
+            <Route path="/leaderboard" element={<Leaderboard />} />
+            <Route path="/mycourse" element={<MyCourse />} />
+            <Route path="/assignment" element={<Assignment />} />
+            <Route path="/attendance" element={<Attendance />} />
+          </Routes>
+        </div>
       </div>
-    </div>
+    </Router>
   );
 }
 
