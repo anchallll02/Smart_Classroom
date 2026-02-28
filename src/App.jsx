@@ -1,7 +1,12 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route, Navigate } from "react-router-dom";
+
+// Components (exact file name match required)
 import Navbar from "./components/Navbar";
 import Sidebar from "./components/Sidebar";
+import AITutor from "./components/AITutor";
+
+// Pages (assuming filenames are exact as written)
 import Dashboard from "./pages/Dashboard";
 import Activity from "./pages/Activity";
 import Settings from "./pages/Settings";
@@ -9,7 +14,6 @@ import Leaderboard from "./pages/Leaderboard";
 import MyCourse from "./pages/MyCourse";
 import Assignment from "./pages/Assignment";
 import Attendance from "./pages/Attendance";
-import AITutor from "./components/AITutor";
 
 function App() {
   return (
